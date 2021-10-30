@@ -9,7 +9,6 @@ types of duplicates:
 - identical name
 - metadata in trailing parentheses or brackets
     - e.g. River: The Joni Letters (Expanded Edition)
-    - e.g. V.S.O.P and V.S.O.P. (Live) are *not* duplicates
     - e.g. Collectors' Items [RVG Remaster]
     - e.g. Dig [Original Jazz Classics Remasters] v.s. Dig [Original Jazz Classics Remasters] (OJC Remaster)
 - accents
