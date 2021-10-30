@@ -1,1 +1,2 @@
 These are just development notes for my reference.
+- [Notes on Spotify Album Duplicates in an Artist's Discography](https://github.com/okjuan/music-lib-bot/wiki/Notes:-Duplicate-Albums-in-an-Artist's-Discography)
