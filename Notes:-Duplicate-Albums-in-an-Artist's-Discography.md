@@ -1,10 +1,10 @@
-### Duplicate Albums in an Artist's Discography
-#### Preamble
+# Duplicate Albums in an Artist's Discography
+## Preamble
 Spotify has multiple versions of albums that I think are worth ignoring when creating a playlist of an artist's discography; I'm working on that functionality on branch `artists_disco` and [issue #18](https://github.com/okjuan/music-lib-bot/issues/18).
 
 I guess this is a spotify-specific endeavor... who knows if other music streaming services do the same thing.
 
-#### Notes
+## Notes
 types of duplicates:
 - identical name
 - metadata in trailing parentheses or brackets
@@ -35,7 +35,7 @@ exceptions i.e. NOT duplicates:
 - sometimes, only an alternative version of the album exists e.g. only an expanded edition
 - Miles Ahead and Miles Ahead (Original Motion Picture Soundtrack)
 
-#### All Herbie Hancock Albums
+## All Herbie Hancock Albums
 'Round Midnight - Original Motion Picture Soundtrack
 1+1
 
@@ -131,7 +131,7 @@ V.S.O.P. (Live)
 
 Village Life
 
-#### All Miles Davis Albums
+## All Miles Davis Albums
 "Four" & More
 '58 Sessions: Featuring Stella
 
@@ -345,7 +345,7 @@ We Want Miles
 You're Under Arrest
 オール・ザ・ベスト マイルス・デイヴィス
 
-#### All Beatles Albums
+## All Beatles Albums
 1 (Remastered)
 A Hard Day's Night (Remastered)
 
